@@ -1,0 +1,13 @@
+{
+  "name": "MedShield AI",
+  "description": "AI-Powered Drug Safety, Monitoring & Anti-Adulteration Intelligence Platform for healthcare cybersecurity.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI-powered drug interaction analysis",
+    "Supply chain tracking",
+    "QR-based batch verification",
+    "Real-time risk dashboard"
+  ]
+}
